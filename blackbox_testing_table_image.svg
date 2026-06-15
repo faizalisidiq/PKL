@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="980" viewBox="0 0 1800 980">
+  <defs>
+    <style>
+      .title { font: 700 32px Arial, Helvetica, sans-serif; fill: #ffffff; }
+      .subtitle { font: 400 16px Arial, Helvetica, sans-serif; fill: #fef3c7; }
+      .head { font: 700 18px Arial, Helvetica, sans-serif; fill: #ffffff; }
+      .cell { font: 400 14px Arial, Helvetica, sans-serif; fill: #111827; }
+      .cellBold { font: 700 14px Arial, Helvetica, sans-serif; fill: #111827; }
+      .small { font: 400 12px Arial, Helvetica, sans-serif; fill: #4b5563; }
+      .grid { stroke: #cbd5e1; stroke-width: 1; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1800" height="980" fill="#f8fafc"/>
+  <rect x="35" y="25" width="1730" height="92" rx="18" fill="#b59356"/>
+  <text x="65" y="64" class="title">Black Box Testing Table</text>
+  <text x="65" y="92" class="subtitle">16 test cases | English | excludes payment and successful notification scenarios</text>
+
+  <rect x="35" y="135" width="1730" height="55" rx="10" fill="#1f2937"/>
+  <text x="60" y="169" class="head">No.</text>
+  <text x="140" y="169" class="head">Module</text>
+  <text x="520" y="169" class="head">Test Case</text>
+  <text x="1070" y="169" class="head">Expected Result</text>
+
+  <line x1="120" y1="135" x2="120" y2="920" class="grid"/>
+  <line x1="500" y1="135" x2="500" y2="920" class="grid"/>
+  <line x1="1040" y1="135" x2="1040" y2="920" class="grid"/>
+
+  <!-- Row backgrounds -->
+  <rect x="35" y="190" width="1730" height="45" fill="#ffffff"/>
+  <rect x="35" y="235" width="1730" height="45" fill="#f9fafb"/>
+  <rect x="35" y="280" width="1730" height="45" fill="#ffffff"/>
+  <rect x="35" y="325" width="1730" height="45" fill="#f9fafb"/>
+  <rect x="35" y="370" width="1730" height="45" fill="#ffffff"/>
+  <rect x="35" y="415" width="1730" height="45" fill="#f9fafb"/>
+  <rect x="35" y="460" width="1730" height="45" fill="#ffffff"/>
+  <rect x="35" y="505" width="1730" height="45" fill="#f9fafb"/>
+  <rect x="35" y="550" width="1730" height="45" fill="#ffffff"/>
+  <rect x="35" y="595" width="1730" height="45" fill="#f9fafb"/>
+  <rect x="35" y="640" width="1730" height="45" fill="#ffffff"/>
+  <rect x="35" y="685" width="1730" height="45" fill="#f9fafb"/>
+  <rect x="35" y="730" width="1730" height="45" fill="#ffffff"/>
+  <rect x="35" y="775" width="1730" height="45" fill="#f9fafb"/>
+  <rect x="35" y="820" width="1730" height="45" fill="#ffffff"/>
+  <rect x="35" y="865" width="1730" height="45" fill="#f9fafb"/>
+
+  <!-- Horizontal grid lines -->
+  <line x1="35" y1="190" x2="1765" y2="190" class="grid"/>
+  <line x1="35" y1="235" x2="1765" y2="235" class="grid"/>
+  <line x1="35" y1="280" x2="1765" y2="280" class="grid"/>
+  <line x1="35" y1="325" x2="1765" y2="325" class="grid"/>
+  <line x1="35" y1="370" x2="1765" y2="370" class="grid"/>
+  <line x1="35" y1="415" x2="1765" y2="415" class="grid"/>
+  <line x1="35" y1="460" x2="1765" y2="460" class="grid"/>
+  <line x1="35" y1="505" x2="1765" y2="505" class="grid"/>
+  <line x1="35" y1="550" x2="1765" y2="550" class="grid"/>
+  <line x1="35" y1="595" x2="1765" y2="595" class="grid"/>
+  <line x1="35" y1="640" x2="1765" y2="640" class="grid"/>
+  <line x1="35" y1="685" x2="1765" y2="685" class="grid"/>
+  <line x1="35" y1="730" x2="1765" y2="730" class="grid"/>
+  <line x1="35" y1="775" x2="1765" y2="775" class="grid"/>
+  <line x1="35" y1="820" x2="1765" y2="820" class="grid"/>
+  <line x1="35" y1="865" x2="1765" y2="865" class="grid"/>
+  <line x1="35" y1="910" x2="1765" y2="910" class="grid"/>
+  <rect x="35" y="135" width="1730" height="775" rx="10" fill="none" class="grid"/>
+
+  <!-- Rows -->
+  <text x="60" y="219" class="cellBold">1</text>
+  <text x="140" y="219" class="cellBold">Authentication</text>
+  <text x="520" y="219" class="cell">Buyer logs in with valid email and password.</text>
+  <text x="1070" y="219" class="cell">The system redirects the buyer to the dashboard.</text>
+
+  <text x="60" y="264" class="cellBold">2</text>
+  <text x="140" y="264" class="cellBold">Authentication</text>
+  <text x="520" y="264" class="cell">Buyer logs in with an invalid password.</text>
+  <text x="1070" y="264" class="cell">The system rejects the login and shows an error message.</text>
+
+  <text x="60" y="309" class="cellBold">3</text>
+  <text x="140" y="309" class="cellBold">Registration</text>
+  <text x="520" y="309" class="cell">New buyer registers with complete and valid data.</text>
+  <text x="1070" y="309" class="cell">The account is created successfully.</text>
+
+  <text x="60" y="354" class="cellBold">4</text>
+  <text x="140" y="354" class="cellBold">Product Browsing</text>
+  <text x="520" y="354" class="cell">User opens the product list page.</text>
+  <text x="1070" y="354" class="cell">The product list is displayed correctly.</text>
+
+  <text x="60" y="399" class="cellBold">5</text>
+  <text x="140" y="399" class="cellBold">Product Detail</text>
+  <text x="520" y="399" class="cell">User opens a product detail page.</text>
+  <text x="1070" y="399" class="cell">The product detail information is displayed completely.</text>
+
+  <text x="60" y="444" class="cellBold">6</text>
+  <text x="140" y="444" class="cellBold">Cart</text>
+  <text x="520" y="444" class="cell">User adds a product to the cart.</text>
+  <text x="1070" y="444" class="cell">The product is added to the cart with the correct quantity.</text>
+
+  <text x="60" y="489" class="cellBold">7</text>
+  <text x="140" y="489" class="cellBold">Cart</text>
+  <text x="520" y="489" class="cell">User increases or decreases product quantity in the cart.</text>
+  <text x="1070" y="489" class="cell">The quantity changes according to the selected action.</text>
+
+  <text x="60" y="534" class="cellBold">8</text>
+  <text x="140" y="534" class="cellBold">Cart</text>
+  <text x="520" y="534" class="cell">User removes an item from the cart.</text>
+  <text x="1070" y="534" class="cell">The item is removed and the cart total is updated.</text>
+
+  <text x="60" y="579" class="cellBold">9</text>
+  <text x="140" y="579" class="cellBold">Checkout</text>
+  <text x="520" y="579" class="cell">User checks out selected valid items.</text>
+  <text x="1070" y="579" class="cell">The checkout page and order summary are displayed.</text>
+
+  <text x="60" y="624" class="cellBold">10</text>
+  <text x="140" y="624" class="cellBold">Checkout</text>
+  <text x="520" y="624" class="cell">User tries to checkout with an empty cart.</text>
+  <text x="1070" y="624" class="cell">The system blocks the action and shows an information message.</text>
+
+  <text x="60" y="669" class="cellBold">11</text>
+  <text x="140" y="669" class="cellBold">Order History</text>
+  <text x="520" y="669" class="cell">Buyer opens the order history page.</text>
+  <text x="1070" y="669" class="cell">The buyer's order list is displayed according to stored data.</text>
+
+  <text x="60" y="714" class="cellBold">12</text>
+  <text x="140" y="714" class="cellBold">Order Detail</text>
+  <text x="520" y="714" class="cell">Buyer opens a specific order detail page.</text>
+  <text x="1070" y="714" class="cell">The full order detail and item list are displayed.</text>
+
+  <text x="60" y="759" class="cellBold">13</text>
+  <text x="140" y="759" class="cellBold">Seller Dashboard</text>
+  <text x="520" y="759" class="cell">Seller opens the dashboard.</text>
+  <text x="1070" y="759" class="cell">Product, order, and stock summaries are displayed correctly.</text>
+
+  <text x="60" y="804" class="cellBold">14</text>
+  <text x="140" y="804" class="cellBold">Order Processing</text>
+  <text x="520" y="804" class="cell">Seller changes order status from pending to confirmed.</text>
+  <text x="1070" y="804" class="cell">The order status changes successfully.</text>
+
+  <text x="60" y="849" class="cellBold">15</text>
+  <text x="140" y="849" class="cellBold">Attendance</text>
+  <text x="520" y="849" class="cell">Seller confirms attendance.</text>
+  <text x="1070" y="849" class="cell">The attendance data is saved and the dashboard updates accordingly.</text>
+
+  <text x="60" y="894" class="cellBold">16</text>
+  <text x="140" y="894" class="cellBold">Complaint Management</text>
+  <text x="520" y="894" class="cell">Buyer submits a complaint with valid content.</text>
+  <text x="1070" y="894" class="cell">The complaint is saved and appears in the complaint list.</text>
+</svg>

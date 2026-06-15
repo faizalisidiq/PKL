@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120">
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; }
+      .titleBar { fill: #b59356; }
+      .tableHead { fill: #1f2937; }
+      .rowA { fill: #ffffff; }
+      .rowB { fill: #f9fafb; }
+      .grid { stroke: #d1d5db; stroke-width: 1; }
+      .title { font: 700 30px Arial, Helvetica, sans-serif; fill: #ffffff; }
+      .subtitle { font: 400 16px Arial, Helvetica, sans-serif; fill: #fef3c7; }
+      .headText { font: 700 17px Arial, Helvetica, sans-serif; fill: #ffffff; }
+      .cellText { font: 400 14px Arial, Helvetica, sans-serif; fill: #111827; }
+      .cellBold { font: 700 14px Arial, Helvetica, sans-serif; fill: #111827; }
+      .small { font: 400 12px Arial, Helvetica, sans-serif; fill: #374151; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1600" height="1120" rx="0" />
+
+  <rect class="titleBar" x="40" y="30" width="1520" height="90" rx="18" />
+  <text class="title" x="70" y="70">Black Box Testing Table - PKL Subuh Berkah</text>
+  <text class="subtitle" x="70" y="98">16 scenarios in English | Excludes payment and successful notification cases</text>
+
+  <rect class="tableHead" x="40" y="140" width="1520" height="52" rx="12" />
+  <line class="grid" x1="120" y1="140" x2="120" y2="1088" />
+  <line class="grid" x1="500" y1="140" x2="500" y2="1088" />
+  <line class="grid" x1="900" y1="140" x2="900" y2="1088" />
+
+  <text class="headText" x="65" y="172">No.</text>
+  <text class="headText" x="145" y="172">Module</text>
+  <text class="headText" x="525" y="172">Test Scenario</text>
+  <text class="headText" x="925" y="172">Expected Result</text>
+
+  <!-- Row template: y starts at 192, height 56 -->
+  <!-- 1 -->
+  <rect class="rowA" x="40" y="192" width="1520" height="56" />
+  <text class="cellBold" x="65" y="226">1</text>
+  <text class="cellBold" x="145" y="220">Login</text>
+  <text class="cellText" x="525" y="218">A buyer logs in with valid email and password.</text>
+  <text class="cellText" x="925" y="218">The system redirects the buyer to the dashboard.</text>
+
+  <!-- 2 -->
+  <rect class="rowB" x="40" y="248" width="1520" height="56" />
+  <text class="cellBold" x="65" y="282">2</text>
+  <text class="cellBold" x="145" y="276">Login</text>
+  <text class="cellText" x="525" y="274">A buyer logs in with an incorrect password.</text>
+  <text class="cellText" x="925" y="274">The system rejects the login and shows an error message.</text>
+
+  <!-- 3 -->
+  <rect class="rowA" x="40" y="304" width="1520" height="56" />
+  <text class="cellBold" x="65" y="338">3</text>
+  <text class="cellBold" x="145" y="332">Registration</text>
+  <text class="cellText" x="525" y="330">A buyer registers with complete and valid data.</text>
+  <text class="cellText" x="925" y="330">The account is created successfully and the login flow is shown.</text>
+
+  <!-- 4 -->
+  <rect class="rowB" x="40" y="360" width="1520" height="56" />
+  <text class="cellBold" x="65" y="394">4</text>
+  <text class="cellBold" x="145" y="388">Product List</text>
+  <text class="cellText" x="525" y="386">A user opens the product listing page.</text>
+  <text class="cellText" x="925" y="386">The product list is displayed according to available data.</text>
+
+  <!-- 5 -->
+  <rect class="rowA" x="40" y="416" width="1520" height="56" />
+  <text class="cellBold" x="65" y="450">5</text>
+  <text class="cellBold" x="145" y="444">Product Detail</text>
+  <text class="cellText" x="525" y="442">A user opens the detail page of one product.</text>
+  <text class="cellText" x="925" y="442">The product detail is displayed completely, including price, stock, and seller info.</text>
+
+  <!-- 6 -->
+  <rect class="rowB" x="40" y="472" width="1520" height="56" />
+  <text class="cellBold" x="65" y="506">6</text>
+  <text class="cellBold" x="145" y="500">Cart</text>
+  <text class="cellText" x="525" y="498">A user adds a product to the cart.</text>
+  <text class="cellText" x="925" y="498">The product appears in the cart with the correct initial quantity.</text>
+
+  <!-- 7 -->
+  <rect class="rowA" x="40" y="528" width="1520" height="56" />
+  <text class="cellBold" x="65" y="562">7</text>
+  <text class="cellBold" x="145" y="556">Cart</text>
+  <text class="cellText" x="525" y="554">A user increases or decreases product quantity in the cart.</text>
+  <text class="cellText" x="925" y="554">The quantity changes according to the user action.</text>
+
+  <!-- 8 -->
+  <rect class="rowB" x="40" y="584" width="1520" height="56" />
+  <text class="cellBold" x="65" y="618">8</text>
+  <text class="cellBold" x="145" y="612">Cart</text>
+  <text class="cellText" x="525" y="610">A user deletes an item from the cart.</text>
+  <text class="cellText" x="925" y="610">The item is removed and the cart total is updated.</text>
+
+  <!-- 9 -->
+  <rect class="rowA" x="40" y="640" width="1520" height="56" />
+  <text class="cellBold" x="65" y="674">9</text>
+  <text class="cellBold" x="145" y="668">Checkout</text>
+  <text class="cellText" x="525" y="666">A user checks out with valid selected items.</text>
+  <text class="cellText" x="925" y="666">The checkout page and order summary are displayed.</text>
+
+  <!-- 10 -->
+  <rect class="rowB" x="40" y="696" width="1520" height="56" />
+  <text class="cellBold" x="65" y="730">10</text>
+  <text class="cellBold" x="145" y="724">Checkout</text>
+  <text class="cellText" x="525" y="722">A user tries to checkout while the cart is empty.</text>
+  <text class="cellText" x="925" y="722">The system blocks the action and shows an information message.</text>
+
+  <!-- 11 -->
+  <rect class="rowA" x="40" y="752" width="1520" height="56" />
+  <text class="cellBold" x="65" y="786">11</text>
+  <text class="cellBold" x="145" y="780">Order History</text>
+  <text class="cellText" x="525" y="778">A buyer opens the order history menu.</text>
+  <text class="cellText" x="925" y="778">The buyer's orders are displayed according to stored data.</text>
+
+  <!-- 12 -->
+  <rect class="rowB" x="40" y="808" width="1520" height="56" />
+  <text class="cellBold" x="65" y="842">12</text>
+  <text class="cellBold" x="145" y="836">Order Detail</text>
+  <text class="cellText" x="525" y="834">A buyer opens the detail of one order.</text>
+  <text class="cellText" x="925" y="834">The order detail and item list are shown completely.</text>
+
+  <!-- 13 -->
+  <rect class="rowA" x="40" y="864" width="1520" height="56" />
+  <text class="cellBold" x="65" y="898">13</text>
+  <text class="cellBold" x="145" y="892">Seller Dashboard</text>
+  <text class="cellText" x="525" y="890">A seller opens the dashboard.</text>
+  <text class="cellText" x="925" y="890">Product, order, and stock summaries are displayed correctly.</text>
+
+  <!-- 14 -->
+  <rect class="rowB" x="40" y="920" width="1520" height="56" />
+  <text class="cellBold" x="65" y="954">14</text>
+  <text class="cellBold" x="145" y="948">Order Processing</text>
+  <text class="cellText" x="525" y="946">A seller changes an order status from pending to confirmed.</text>
+  <text class="cellText" x="925" y="946">The order status changes according to the seller action.</text>
+
+  <!-- 15 -->
+  <rect class="rowA" x="40" y="976" width="1520" height="56" />
+  <text class="cellBold" x="65" y="1010">15</text>
+  <text class="cellBold" x="145" y="1004">Attendance</text>
+  <text class="cellText" x="525" y="1002">A seller confirms attendance.</text>
+  <text class="cellText" x="925" y="1002">The attendance data is saved and the dashboard updates accordingly.</text>
+
+  <!-- 16 -->
+  <rect class="rowB" x="40" y="1032" width="1520" height="56" />
+  <text class="cellBold" x="65" y="1066">16</text>
+  <text class="cellBold" x="145" y="1060">Complaint</text>
+  <text class="cellText" x="525" y="1058">A buyer sends a complaint with valid content.</text>
+  <text class="cellText" x="925" y="1058">The complaint is saved and shown in the complaint list.</text>
+
+  <!-- Borders -->
+  <rect x="40" y="140" width="1520" height="948" rx="12" fill="none" class="grid" />
+  <line class="grid" x1="40" y1="192" x2="1560" y2="192" />
+  <line class="grid" x1="40" y1="248" x2="1560" y2="248" />
+  <line class="grid" x1="40" y1="304" x2="1560" y2="304" />
+  <line class="grid" x1="40" y1="360" x2="1560" y2="360" />
+  <line class="grid" x1="40" y1="416" x2="1560" y2="416" />
+  <line class="grid" x1="40" y1="472" x2="1560" y2="472" />
+  <line class="grid" x1="40" y1="528" x2="1560" y2="528" />
+  <line class="grid" x1="40" y1="584" x2="1560" y2="584" />
+  <line class="grid" x1="40" y1="640" x2="1560" y2="640" />
+  <line class="grid" x1="40" y1="696" x2="1560" y2="696" />
+  <line class="grid" x1="40" y1="752" x2="1560" y2="752" />
+  <line class="grid" x1="40" y1="808" x2="1560" y2="808" />
+  <line class="grid" x1="40" y1="864" x2="1560" y2="864" />
+  <line class="grid" x1="40" y1="920" x2="1560" y2="920" />
+  <line class="grid" x1="40" y1="976" x2="1560" y2="976" />
+  <line class="grid" x1="40" y1="1032" x2="1560" y2="1032" />
+  <line class="grid" x1="40" y1="1088" x2="1560" y2="1088" />
+</svg>
